@@ -25,7 +25,7 @@ from scipy.linalg import eigh, eigh_tridiagonal
 
 import argparse
 
-PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots" / "02"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 # hbar^2 / (2 m_e) in eV nm^2  (~0.0381 eV nm^2)

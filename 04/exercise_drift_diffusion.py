@@ -22,7 +22,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots" / "04"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 

@@ -8,7 +8,7 @@ from scipy.sparse.linalg import eigsh
 from scipy.integrate import solve_ivp
 from scipy.constants import h
 
-PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots" / "01"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 

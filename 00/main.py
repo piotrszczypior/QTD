@@ -4,7 +4,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots" / "00"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 

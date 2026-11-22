@@ -26,7 +26,7 @@ import scipy.constants as const
 import scipy.optimize
 from scipy.integrate import trapezoid
 
-PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots"
+PLOTS_DIR = Path(__file__).resolve().parent.parent / "plots" / "03"
 PLOTS_DIR.mkdir(parents=True, exist_ok=True)
 
 
